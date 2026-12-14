@@ -1,0 +1,221 @@
+body{
+    background-color: black;
+    color:  white;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+header img{
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: red;
+    transition: 0.3s;
+}
+
+.thechampionship{
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+    border-bottom: 2px solid #ff2d2d;
+}
+
+.thechampionship img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.underline{
+    margin-left: 0;
+    width: 50px;
+    border: 2px solid #ff2d2d;
+}
+
+.betweensectionsline{
+    border: none;
+    border-top: 1px solid #bdbdbd;
+    width: 95%;
+    margin: 30px auto;
+}
+
+.intro{
+    padding: 40px;
+}
+
+.alcim{
+    color: #FF2D2D;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.focim{
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+.szoveg{
+    line-height: 1.6;
+    color: #bdbdbd;
+    font-size: 17px;
+}
+
+.how{
+    padding: 40px;
+}
+
+.infosor{
+    display: flex;
+    gap: 30px;
+}
+
+.inforesz{
+    background-color: #151515;
+    flex: 1;
+    padding: 20px;
+    margin: 15px 0 15px 0;
+    border-radius: 14px;
+}
+
+.inforesz span{
+    color: #FF2D2D;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.inforesz h2{
+    text-transform: uppercase;
+    margin-top: 15px;
+}
+
+.aroundtheworld{
+    padding: 40px;
+}
+
+.orszagsor{
+    display: flex;
+    gap: 30px;
+}
+
+.orszagresz{
+    background-color: #151515;
+    flex: 1;
+    margin: 15px 0 15px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.orszagresz img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.orszagresz > div{
+    padding: 20px;
+}
+
+.montecarlo, .kenya{
+    object-position: center bottom;
+}
+
+.sweden{
+    object-position: 50% 80%;
+}
+
+.portugal{
+    object-position: 50% 60%;
+}
+
+.finland, .japan{
+    object-position: 50% 40%;
+}
+
+.orszagresz h2{
+    text-transform: uppercase;
+}
+
+.surface{
+    border-top: 1px solid #bdbdbd;
+    padding-top: 10px;
+    margin-top: 30px;
+}
+
+.surface h4{
+    font-weight: normal;
+    color: #bdbdbd;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.surface p{
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.redhr{
+    border: 2px solid #FF2D2D;
+}
+
+footer{
+    text-align: center;
+}
+
+footer h1{
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+.greyhr{
+    border: none;
+    border-top: 1px solid #bdbdbd;
+    width: 1800px;
+}
+
+footer p{
+    color: #bdbdbd;
+}
+
+.backtotop{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #FF2D2D;
+}
+
+.backtotop:hover{
+    font-weight: bold;
+}
+
+html{
+    scroll-behavior: smooth;
+}
