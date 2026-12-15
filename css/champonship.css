@@ -65,10 +65,6 @@ nav a:hover{
     margin: 30px auto;
 }
 
-.intro{
-    padding: 40px;
-}
-
 .alcim{
     color: #FF2D2D;
     font-size: 16px;
@@ -85,6 +81,10 @@ nav a:hover{
     line-height: 1.6;
     color: #bdbdbd;
     font-size: 17px;
+}
+
+.intro{
+    padding: 40px;
 }
 
 .how{
